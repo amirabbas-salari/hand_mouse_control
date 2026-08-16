@@ -123,11 +123,11 @@ py --version
 ## 2. Clone the Repository
 
 ``` bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/hand_mouse_control.git
+git clone https://github.com/amirabbas-salari/hand_mouse_control.git
 cd hand_mouse_control
 ```
 
-Replace `YOUR_GITHUB_USERNAME` with your GitHub username.
+Replace `amirabbas-salari` with your GitHub username.
 
 ## 3. Create a Virtual Environment
 
@@ -510,11 +510,11 @@ See the `LICENSE` file for details.
 
 # 👨‍💻 Author
 
-**YOUR_NAME**
+**Amir Abbas Salari Nasab**
 
 GitHub:
 
-`https://github.com/YOUR_GITHUB_USERNAME`
+`https://github.com/amirabbas-salari`
 
 # ⭐ Support
 
