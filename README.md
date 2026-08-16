@@ -506,8 +506,6 @@ git push origin feature/new-gesture
 
 This project is licensed under the MIT License.
 
-See the `LICENSE` file for details.
-
 # 👨‍💻 Author
 
 **Amir Abbas Salari Nasab**
