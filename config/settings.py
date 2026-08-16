@@ -1,0 +1,21 @@
+MODEL_PATH = "models/hand_landmarker.task"
+
+CAMERA_INDEX = 0
+
+
+# Mouse
+
+SMOOTHING = 0.25
+
+FRAME_MARGIN = 80
+
+
+# Gesture
+
+LEFT_CLICK_DISTANCE = 35
+
+RIGHT_CLICK_DISTANCE = 40
+
+SCROLL_THRESHOLD = 30
+
+SCROLL_SPEED = 3
